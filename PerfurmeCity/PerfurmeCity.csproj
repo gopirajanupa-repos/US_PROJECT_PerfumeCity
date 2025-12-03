@@ -1,0 +1,283 @@
+﻿<Project ToolsVersion="15.0" DefaultTargets="Build" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <Import Project="..\packages\Microsoft.CodeDom.Providers.DotNetCompilerPlatform.2.0.1\build\net46\Microsoft.CodeDom.Providers.DotNetCompilerPlatform.props" Condition="Exists('..\packages\Microsoft.CodeDom.Providers.DotNetCompilerPlatform.2.0.1\build\net46\Microsoft.CodeDom.Providers.DotNetCompilerPlatform.props')" />
+  <Import Project="$(MSBuildExtensionsPath)\$(MSBuildToolsVersion)\Microsoft.Common.props" Condition="Exists('$(MSBuildExtensionsPath)\$(MSBuildToolsVersion)\Microsoft.Common.props')" />
+  <PropertyGroup>
+    <Configuration Condition=" '$(Configuration)' == '' ">Debug</Configuration>
+    <Platform Condition=" '$(Platform)' == '' ">AnyCPU</Platform>
+    <ProductVersion>
+    </ProductVersion>
+    <SchemaVersion>2.0</SchemaVersion>
+    <ProjectGuid>{EE4A954F-9630-4532-8DCE-F0FE2F23B656}</ProjectGuid>
+    <ProjectTypeGuids>{349c5851-65df-11da-9384-00065b846f21};{fae04ec0-301f-11d3-bf4b-00c04f79efbc}</ProjectTypeGuids>
+    <OutputType>Library</OutputType>
+    <AppDesignerFolder>Properties</AppDesignerFolder>
+    <RootNamespace>PerfurmeCity</RootNamespace>
+    <AssemblyName>PerfurmeCity</AssemblyName>
+    <TargetFrameworkVersion>v4.7.2</TargetFrameworkVersion>
+    <UseIISExpress>true</UseIISExpress>
+    <Use64BitIISExpress />
+    <IISExpressSSLPort>44386</IISExpressSSLPort>
+    <IISExpressAnonymousAuthentication />
+    <IISExpressWindowsAuthentication />
+    <IISExpressUseClassicPipelineMode />
+    <UseGlobalApplicationHostFile />
+    <NuGetPackageImportStamp>
+    </NuGetPackageImportStamp>
+  </PropertyGroup>
+  <PropertyGroup Condition=" '$(Configuration)|$(Platform)' == 'Debug|AnyCPU' ">
+    <DebugSymbols>true</DebugSymbols>
+    <DebugType>full</DebugType>
+    <Optimize>false</Optimize>
+    <OutputPath>bin\</OutputPath>
+    <DefineConstants>DEBUG;TRACE</DefineConstants>
+    <ErrorReport>prompt</ErrorReport>
+    <WarningLevel>4</WarningLevel>
+  </PropertyGroup>
+  <PropertyGroup Condition=" '$(Configuration)|$(Platform)' == 'Release|AnyCPU' ">
+    <DebugSymbols>true</DebugSymbols>
+    <DebugType>pdbonly</DebugType>
+    <Optimize>true</Optimize>
+    <OutputPath>bin\</OutputPath>
+    <DefineConstants>TRACE</DefineConstants>
+    <ErrorReport>prompt</ErrorReport>
+    <WarningLevel>4</WarningLevel>
+  </PropertyGroup>
+  <ItemGroup>
+    <Reference Include="Microsoft.CSharp" />
+    <Reference Include="Microsoft.Data.Tools.Com.Interop, Version=17.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a, processorArchitecture=MSIL" />
+    <Reference Include="Microsoft.VisualStudio.OLE.Interop, Version=17.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a, processorArchitecture=MSIL" />
+    <Reference Include="PresentationCore" />
+    <Reference Include="System.Numerics" />
+    <Reference Include="System.Security" />
+    <Reference Include="System.Web.DynamicData" />
+    <Reference Include="System.Web.Entity" />
+    <Reference Include="System.Web.ApplicationServices" />
+    <Reference Include="System.ComponentModel.DataAnnotations" />
+    <Reference Include="System" />
+    <Reference Include="System.Data" />
+    <Reference Include="System.Core" />
+    <Reference Include="System.Data.DataSetExtensions" />
+    <Reference Include="System.Web.Extensions" />
+    <Reference Include="System.Xml.Linq" />
+    <Reference Include="System.Drawing" />
+    <Reference Include="System.Web" />
+    <Reference Include="System.Xml" />
+    <Reference Include="System.Configuration" />
+    <Reference Include="System.Web.Services" />
+    <Reference Include="System.EnterpriseServices" />
+  </ItemGroup>
+  <ItemGroup>
+    <Reference Include="Microsoft.CodeDom.Providers.DotNetCompilerPlatform">
+      <HintPath>..\packages\Microsoft.CodeDom.Providers.DotNetCompilerPlatform.2.0.1\lib\net45\Microsoft.CodeDom.Providers.DotNetCompilerPlatform.dll</HintPath>
+    </Reference>
+  </ItemGroup>
+  <ItemGroup>
+    <Content Include="IMAGES\1.jpg" />
+    <Content Include="IMAGES\2.jfif" />
+    <Content Include="IMAGES\3.jfif" />
+    <Content Include="IMAGES\4.jfif" />
+    <Content Include="IMAGES\5.jfif" />
+    <Content Include="IMAGES\9.jfif" />
+    <Content Include="IMAGES\AD.jpg" />
+    <Content Include="IMAGES\asiandelight.jpg" />
+    <Content Include="IMAGES\DEF2.jpg" />
+    <Content Include="IMAGES\Geshas.jpg" />
+    <Content Include="IMAGES\IRA_EVVA.jpg" />
+    <Content Include="IMAGES\monticelllo.jpg" />
+    <Content Include="IMAGES\ServerImage\amber.jpg" />
+    <Content Include="IMAGES\ServerImage\ambrette-seed.jpg" />
+    <Content Include="IMAGES\ServerImage\anise.jpg" />
+    <Content Include="IMAGES\ServerImage\asiandelight.jpg" />
+    <Content Include="IMAGES\ServerImage\azzaro.JPG" />
+    <Content Include="IMAGES\ServerImage\benzoin.jpg" />
+    <Content Include="IMAGES\ServerImage\berry.JPG" />
+    <Content Include="IMAGES\ServerImage\black-pepper.jpg" />
+    <Content Include="IMAGES\ServerImage\bloe.JPG" />
+    <Content Include="IMAGES\ServerImage\burberry.JPG" />
+    <Content Include="IMAGES\ServerImage\citizen jav.JPG" />
+    <Content Include="IMAGES\ServerImage\Cologne mankind.JPG" />
+    <Content Include="IMAGES\ServerImage\fahrenh.JPG" />
+    <Content Include="IMAGES\ServerImage\fregramo.JPG" />
+    <Content Include="IMAGES\ServerImage\monticelllo.jpg" />
+    <Content Include="IMAGES\SLIDE2.png" />
+    <Content Include="IMAGES\ValentynVolkov.jpg" />
+    <Content Include="SQL LIBRARY\Address.sql" />
+    <Content Include="SQL LIBRARY\Create Cartdetails.sql" />
+    <Content Include="SQL LIBRARY\Create Db.sql" />
+    <Content Include="SQL LIBRARY\CreateTable_Ingridents.sql" />
+    <Content Include="SQL LIBRARY\fun.sql" />
+    <Content Include="SQL LIBRARY\Orders.sql" />
+    <Content Include="SQL LIBRARY\search.sql" />
+    <Content Include="SQL LIBRARY\SP_Login.sql" />
+    <Content Include="SQL LIBRARY\SP_newregistrationofuser.sql" />
+    <Content Include="SQL LIBRARY\SP_SaveProductInformation.sql" />
+    <Content Include="SQL LIBRARY\table_createproduct.sql" />
+    <Content Include="SQL LIBRARY\Users_table.sql" />
+    <Content Include="UI\AdminPane.aspx" />
+    <Content Include="UI\CartPage.aspx" />
+    <Content Include="UI\DeleteCartItem.aspx" />
+    <Content Include="UI\Home.aspx" />
+    <Content Include="UI\IngridentDetails.aspx" />
+    <Content Include="UI\Myorders.aspx" />
+    <Content Include="UI\OurIngridents.aspx" />
+    <Content Include="UI\Products.aspx" />
+    <Content Include="UI\ProductsByGender.aspx" />
+    <Content Include="UI\SearchResults.aspx" />
+    <Content Include="UI\ShippingAddress.aspx" />
+    <Content Include="UI\SigIn.aspx" />
+    <Content Include="Web.config" />
+  </ItemGroup>
+  <ItemGroup>
+    <Compile Include="DATA\DataAccess.cs" />
+    <Compile Include="DATA\ProductDAL.cs" />
+    <Compile Include="MASTERPAGES\MasterLayout.Master.cs">
+      <DependentUpon>MasterLayout.Master</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="MASTERPAGES\MasterLayout.Master.designer.cs">
+      <DependentUpon>MasterLayout.Master</DependentUpon>
+    </Compile>
+    <Compile Include="MODELS\CartItems.cs" />
+    <Compile Include="MODELS\Ingridients.cs" />
+    <Compile Include="MODELS\Products.cs" />
+    <Compile Include="MODELS\Users.cs" />
+    <Compile Include="Properties\AssemblyInfo.cs" />
+    <Compile Include="UI\AdminPane.aspx.cs">
+      <DependentUpon>AdminPane.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="UI\AdminPane.aspx.designer.cs">
+      <DependentUpon>AdminPane.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="UI\CartPage.aspx.cs">
+      <DependentUpon>CartPage.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="UI\CartPage.aspx.designer.cs">
+      <DependentUpon>CartPage.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="UI\DeleteCartItem.aspx.cs">
+      <DependentUpon>DeleteCartItem.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="UI\DeleteCartItem.aspx.designer.cs">
+      <DependentUpon>DeleteCartItem.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="UI\Home.aspx.cs">
+      <DependentUpon>Home.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="UI\Home.aspx.designer.cs">
+      <DependentUpon>Home.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="UI\IngridentDetails.aspx.cs">
+      <DependentUpon>IngridentDetails.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="UI\IngridentDetails.aspx.designer.cs">
+      <DependentUpon>IngridentDetails.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="UI\Myorders.aspx.cs">
+      <DependentUpon>Myorders.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="UI\Myorders.aspx.designer.cs">
+      <DependentUpon>Myorders.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="UI\OurIngridents.aspx.cs">
+      <DependentUpon>OurIngridents.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="UI\OurIngridents.aspx.designer.cs">
+      <DependentUpon>OurIngridents.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="UI\Products.aspx.cs">
+      <DependentUpon>Products.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="UI\Products.aspx.designer.cs">
+      <DependentUpon>Products.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="UI\ProductsByGender.aspx.cs">
+      <DependentUpon>ProductsByGender.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="UI\ProductsByGender.aspx.designer.cs">
+      <DependentUpon>ProductsByGender.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="UI\SearchResults.aspx.cs">
+      <DependentUpon>SearchResults.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="UI\SearchResults.aspx.designer.cs">
+      <DependentUpon>SearchResults.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="UI\ShippingAddress.aspx.cs">
+      <DependentUpon>ShippingAddress.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="UI\ShippingAddress.aspx.designer.cs">
+      <DependentUpon>ShippingAddress.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="UI\SigIn.aspx.cs">
+      <DependentUpon>SigIn.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="UI\SigIn.aspx.designer.cs">
+      <DependentUpon>SigIn.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="UI\XLWorkbook.cs" />
+  </ItemGroup>
+  <ItemGroup>
+    <Content Include="MASTERPAGES\MasterLayout.Master" />
+    <Content Include="IMAGES\VALUE ADON DOCUMENT.docx" />
+    <None Include="packages.config" />
+    <None Include="Web.Debug.config">
+      <DependentUpon>Web.config</DependentUpon>
+    </None>
+    <None Include="Web.Release.config">
+      <DependentUpon>Web.config</DependentUpon>
+    </None>
+  </ItemGroup>
+  <ItemGroup>
+    <Folder Include="IMAGES\Ingredients\" />
+  </ItemGroup>
+  <PropertyGroup>
+    <VisualStudioVersion Condition="'$(VisualStudioVersion)' == ''">10.0</VisualStudioVersion>
+    <VSToolsPath Condition="'$(VSToolsPath)' == ''">$(MSBuildExtensionsPath32)\Microsoft\VisualStudio\v$(VisualStudioVersion)</VSToolsPath>
+  </PropertyGroup>
+  <Import Project="$(MSBuildBinPath)\Microsoft.CSharp.targets" />
+  <Import Project="$(VSToolsPath)\WebApplications\Microsoft.WebApplication.targets" Condition="'$(VSToolsPath)' != ''" />
+  <Import Project="$(MSBuildExtensionsPath32)\Microsoft\VisualStudio\v10.0\WebApplications\Microsoft.WebApplication.targets" Condition="false" />
+  <ProjectExtensions>
+    <VisualStudio>
+      <FlavorProperties GUID="{349c5851-65df-11da-9384-00065b846f21}">
+        <WebProjectProperties>
+          <UseIIS>True</UseIIS>
+          <AutoAssignPort>True</AutoAssignPort>
+          <DevelopmentServerPort>60282</DevelopmentServerPort>
+          <DevelopmentServerVPath>/</DevelopmentServerVPath>
+          <IISUrl>https://localhost:44386/</IISUrl>
+          <NTLMAuthentication>False</NTLMAuthentication>
+          <UseCustomServer>False</UseCustomServer>
+          <CustomServerUrl>
+          </CustomServerUrl>
+          <SaveServerSettingsInUserFile>False</SaveServerSettingsInUserFile>
+        </WebProjectProperties>
+      </FlavorProperties>
+    </VisualStudio>
+  </ProjectExtensions>
+  <Target Name="EnsureNuGetPackageBuildImports" BeforeTargets="PrepareForBuild">
+    <PropertyGroup>
+      <ErrorText>This project references NuGet package(s) that are missing on this computer. Use NuGet Package Restore to download them.  For more information, see http://go.microsoft.com/fwlink/?LinkID=322105. The missing file is {0}.</ErrorText>
+    </PropertyGroup>
+    <Error Condition="!Exists('..\packages\Microsoft.CodeDom.Providers.DotNetCompilerPlatform.2.0.1\build\net46\Microsoft.CodeDom.Providers.DotNetCompilerPlatform.props')" Text="$([System.String]::Format('$(ErrorText)', '..\packages\Microsoft.CodeDom.Providers.DotNetCompilerPlatform.2.0.1\build\net46\Microsoft.CodeDom.Providers.DotNetCompilerPlatform.props'))" />
+  </Target>
+  <!-- To modify your build process, add your task inside one of the targets below and uncomment it. 
+       Other similar extension points exist, see Microsoft.Common.targets.
+  <Target Name="BeforeBuild">
+  </Target>
+  <Target Name="AfterBuild">
+  </Target>
+  -->
+</Project>
